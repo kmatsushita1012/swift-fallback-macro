@@ -4,7 +4,7 @@
 
 ## 要件
 
-- Swift 6.4 以降
+- Swift 6.2 以降
 - iOS 16、macOS 13、tvOS 16、watchOS 9 以降
 
 ## Swift Package Manager

@@ -1,4 +1,4 @@
-// swift-tools-version: 6.4
+// swift-tools-version: 6.2
 
 import CompilerPluginSupport
 import PackageDescription
@@ -15,7 +15,7 @@ let package = Package(
         .library(name: "Fallback", targets: ["Fallback"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftlang/swift-syntax", from: "604.0.0"),
+        .package(url: "https://github.com/swiftlang/swift-syntax", exact: "602.0.0"),
     ],
     targets: [
         .macro(
